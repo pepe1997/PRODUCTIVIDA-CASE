@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Control en Vivo - Productividad Case</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">Ola + Asignacion</p>
+      <h1>Control en Vivo de Productividad Case</h1>
+    </div>
+    <div class="cutoff" id="cutoffBox"></div>
+  </header>
+
+  <main>
+    <section class="kpi-grid" id="kpiGrid"></section>
+
+    <section class="grid two">
+      <article class="panel">
+        <div class="panel-head">
+          <h2>Bultos por hora</h2>
+          <span>Pick activo con Tiempo Pick</span>
+        </div>
+        <canvas id="hourlyChart" width="960" height="360"></canvas>
+      </article>
+
+      <article class="panel">
+        <div class="panel-head">
+          <h2>Promedio por usuario</h2>
+          <span>Bultos / horas activas</span>
+        </div>
+        <canvas id="userAvgChart" width="720" height="360"></canvas>
+      </article>
+    </section>
+
+    <section class="grid two">
+      <article class="panel">
+        <div class="panel-head">
+          <h2>Productividad usuario-hora</h2>
+          <span>Curvas por picker</span>
+        </div>
+        <div class="legend" id="userLegend"></div>
+        <canvas id="userHourlyChart" width="960" height="380"></canvas>
+      </article>
+
+      <article class="panel">
+        <div class="panel-head">
+          <h2>Avance por ola</h2>
+          <span>Plan, pick y drop</span>
+        </div>
+        <div class="table-wrap" id="waveTable"></div>
+      </article>
+    </section>
+
+    <section class="grid two">
+      <article class="panel">
+        <div class="panel-head">
+          <h2>Ranking de usuarios</h2>
+          <span>Promedio bultos/hora</span>
+        </div>
+        <div class="table-wrap" id="userTable"></div>
+      </article>
+
+      <article class="panel">
+        <div class="panel-head">
+          <h2>Detalle por hora</h2>
+          <span>General del turno</span>
+        </div>
+        <div class="table-wrap" id="hourTable"></div>
+      </article>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Detalle por pasillo</h2>
+        <span>Plan, pick, pendiente y avance</span>
+      </div>
+      <div class="table-wrap" id="aisleTable"></div>
+    </section>
+  </main>
+
+  <script src="./data-inline.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
